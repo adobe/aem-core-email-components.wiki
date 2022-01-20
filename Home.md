@@ -1,3 +1,1 @@
-A set of core email components that render email-compliant HTML output to deliver the content via solutions like Adobe Campaign.
-
-User Story: As an author, I want to create emails in AEM from an editable template and a set of core components so that I have the flexibility to assemble a layout that fits my needs, but also enough governance to not deviate from the brand guidelines.
+A set of core email components that render email-compliant HTML output to deliver the content via solutions like Adobe Campaign. These components offer marketing practitioners the possibility to create the content and to assemble the layout for email communications in very much the same way as they assemble web experiences. This allows them to be efficient in their task, to reuse content that has been prepared for web channels, and to ensure some governance to not deviate from the brand guidelines.
