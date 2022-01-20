@@ -10,4 +10,4 @@
 * [Teaser component](Teaser-component)
 * [Content Fragment component](Content-Fragment-component)
 * [Experience Fragment component](Experience-Fragment-component)
-* [Personalization component](Personalization-component)
+* [Segmentation component](Segmentation-component)
