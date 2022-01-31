@@ -55,9 +55,8 @@ Make sure you configure the externalizer server at https://host:port/system/cons
 Configure the domains with the correct host and port. (Avoid using localhost)
 
 Follow this [document](https://experienceleague.adobe.com/docs/experience-manager-65/authoring/aem-adobe-campaign/campaign.html?lang=en) to create an email with AEM and process it with Adobe Campaign.
-Ensure you have added 
-If Adobe Campaign displays an error when clicking the Synchronize button
-If when clicking the Synchronize button in Adobe Campaign Classic, you see the following error:
+
+If Adobe Campaign displays an error when clicking the Synchronize button in Adobe Campaign Classic, you see the following error:
 
 > __Error while executing the method ‘aemListContent' of service [nms:delivery](https://nmsdelivery/)__
 > __To fix this issue, make sure the AEM connection-url configured in the External Accounts is reachable from the machine.__
