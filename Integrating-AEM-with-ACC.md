@@ -1,8 +1,9 @@
 The following steps are described in detail in this [document](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/campaignonpremise.html)
 
-Helpful links: [Troubleshooting your Adobe Campaign Integration](https://experienceleague.adobe.com/docs/experience-manager-64/administering/integration/troubleshooting-campaignintegration.html?lang=en#:~:text=If%20Adobe%20Campaign%20displays%20an%20error%20when%20clicking%20the%20Synchronize%20button&text=To%20fix%20this%20issue%2C%20make,IP%2Daddress%20solved%20this%20issue.)
+Helpful links: [Troubleshooting your Adobe Campaign Integration](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/troubleshooting-campaignintegration.html?lang=en)
 
 [Working with Adobe Campaign Classic and Adobe Campaign Standard](https://experienceleague.adobe.com/docs/experience-manager-65/authoring/aem-adobe-campaign/campaign.html?lang=en)
+
 
 Adobe Campaign lets you manage email delivery content and forms directly in Adobe Experience Manager.
 
