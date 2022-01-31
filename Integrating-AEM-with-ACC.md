@@ -13,7 +13,7 @@ To use both solutions together at the same, you must first configure them to con
 
 **Configure aemserver operator**
 1. Log into the ACC
-2.Select Explorer > Adminstration > Access Managment > Operators
+2. Select Explorer > Adminstration > Access Managment > Operators
 3. Under aemserver Edit > Access rights > Edit access parameters
 > By default, no security zone is configured for this operator. To connect to Adobe Campaign via AEM, you must select one.
 > In the serverConf.xml file, the allowUserPassword attribute of the selected security zone must be set to true to authorize AEM to connect Adobe Campaign via login/password. 
