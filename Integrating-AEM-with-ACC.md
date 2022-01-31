@@ -51,7 +51,7 @@ mcm/campaign/components/newsletter
 (After you create your email and publish it, you need to re-publish the configuration onto your publish instance.)
 
 **Configuring the externalizer**
-Make sure you configure the externalizer server at https://<host>:<port>/system/console/configMgr/com.day.cq.commons.impl.ExternalizerImpl
+Make sure you configure the externalizer server at https://host:port/system/console/configMgr/com.day.cq.commons.impl.ExternalizerImpl
 Configure the domains with the correct host and port. (Avoid using localhost)
 
 Follow this [document](https://experienceleague.adobe.com/docs/experience-manager-65/authoring/aem-adobe-campaign/campaign.html?lang=en) to create an email with AEM and process it with Adobe Campaign.
