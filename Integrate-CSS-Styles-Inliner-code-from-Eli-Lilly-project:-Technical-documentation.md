@@ -15,9 +15,9 @@ Execution can be invoked by calling the _getHtmlWithInlineStyles()_ method, whic
 and simply returns a **String**, which contains the HTML page where all the CSS rules have been inlined, with a "style" tag with all unmatched or non-inlinable rules(media queries, pseudo-selectors...).
 
 StyleMergerMode can have 3 different values, which are:
-1. PROCESS_SPECIFICITY: conflicting CSS properties with higher CSS specificity (see [CSS specificity](https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity) are kept, non-conflicting properties are always added, styles already present in HTML components are inserted at the end of the "style" property (to override overlapping properties that comes from CSS stylesheet).
-2. IGNORE_SPECIFICITY: conflicting CSS properties are always overridden, non-conflicting properties are always added, styles already present in HTML components are inserted at the beginning of the "style" property.
-3. ALWAYS_APPEND: all properties are always added (ignoring duplication), styles already present in HTML components are inserted at the beginning of the "style" property.
+1. _PROCESS_SPECIFICITY_: conflicting CSS properties with higher CSS specificity (see [CSS specificity](https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity) are kept, non-conflicting properties are always added, styles already present in HTML components are inserted at the end of the "style" property (to override overlapping properties that comes from CSS stylesheet).
+2. _IGNORE_SPECIFICITY_: conflicting CSS properties are always overridden, non-conflicting properties are always added, styles already present in HTML components are inserted at the beginning of the "style" property.
+3. _ALWAYS_APPEND_: all properties are always added (ignoring duplication), styles already present in HTML components are inserted at the beginning of the "style" property.
 
 The main actors involved in execution are:
 1. **StyleExtractor**: utility that extracts CSS from external links **and** from internal style tag.
