@@ -26,6 +26,8 @@ The main actors involved in execution are:
 4. **StyleTokenFactory**: utility that simplifies **StyleToken**s handling (creation and update).
 5. **StyleMerger**: utility that merges CSS style already present in HTML components with that coming from CSS stylesheet. Its behavior can be selected from 3 different modes.
 
+Execution can also be invoked via servlet (**StylesInlinerServlet**); in that case, the style merger mode option can be selected using context-aware configuration (**StylesInlinerContextAwareConfiguration**). 
+
 ## Execution steps
 1. The HTML document is parsed using Jsoup (see [Jsoup](https://jsoup.org/)) 
 2. The CSS style is retrieved by **StyleExtractor**
