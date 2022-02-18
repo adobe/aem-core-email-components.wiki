@@ -4,6 +4,27 @@ These components offer marketing practitioners the possibility to create the con
 
 # Release Notes
 
-## V0.2
+## Current release:
+
+## Past releases:
+
+## Upcoming releases:
+
+###  V0.2 (scheduled 02/23)
 * Page component: https://github.com/adobe/aem-core-email-components/issues/3
 * Push content from AEM to ACC: https://github.com/adobe/aem-core-email-components/issues/18
+
+### V0.3 (scheduled 03/09)
+* Container component: https://github.com/adobe/aem-core-email-components/issues/4
+* Text component: https://github.com/adobe/aem-core-email-components/issues/5
+
+### V0.4 (scheduled 03/23)
+* Image component: https://github.com/adobe/aem-core-email-components/issues/6
+* Title component: https://github.com/adobe/aem-core-email-components/issues/8
+* Content Fragment component: https://github.com/adobe/aem-core-email-components/issues/10
+* Experience Fragment component: https://github.com/adobe/aem-core-email-components/issues/11
+
+### V0.5 (scheduled 04/06)
+* Button component: https://github.com/adobe/aem-core-email-components/issues/7
+* Teaser component: https://github.com/adobe/aem-core-email-components/issues/9
+* Segmentation component: https://github.com/adobe/aem-core-email-components/issues/12
