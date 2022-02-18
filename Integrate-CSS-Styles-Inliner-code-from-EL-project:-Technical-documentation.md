@@ -1,4 +1,4 @@
-# Integrate CSS Styles Inliner code from Eli Lilly project
+# Integrate CSS Styles Inliner code from EL project
 
 ## Overview
 
