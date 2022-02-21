@@ -32,7 +32,7 @@ To use both solutions together at the same, you must first configure them to con
 **Verify the AEMResourceTypeFilter option**
 1. Go to Platform > Options.
 2. In the AEMResourceTypeFilter option, check that the paths are correct. This field must contain the value:
-mcm/campaign/components/newsletter,mcm/campaign/components/campaign_newsletterpage,mcm/neolane/components/newsletter
+mcm/campaign/components/newsletter,mcm/campaign/components/campaign_newsletterpage,mcm/neolane/components/newsletter,core/wcm/components/page/v3/page
 
 Or in some cases, the value is as follows:
 mcm/campaign/components/newsletter
