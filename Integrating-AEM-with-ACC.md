@@ -26,7 +26,7 @@ To use both solutions together at the same, you must first configure them to con
 **Configure an AEM external account**
 1. Go to the Administration > Platform > External Accounts node.
 2. Create a new external account and select the AEM type.
-3.Enter the access parameters for your AEM authoring instance: the server address(make sure it does not end with a trailing slash) as well as the ID and password used to connect to this instance
+3. Enter the access parameters for your AEM authoring instance: the server address(make sure it does not end with a trailing slash) as well as the ID and password used to connect to this instance
 4. Ensure the enabled checkbox is selected
 
 **Verify the AEMResourceTypeFilter option**
