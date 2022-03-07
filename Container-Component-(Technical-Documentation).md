@@ -1,0 +1,19 @@
+# Container Component
+Core E-mail Components Container Component.
+
+## Features
+* Configurable layout with dropdown of different column split up options.
+* Extends the core container component 
+
+## Use Object
+The Container component uses the `com.adobe.cq.wcm.core.components.models.ContainerModel` Sling model as its Use-object.
+
+## Edit Dialog Properties
+The following properties are written to JCR for this Container component and are expected to be available as Resource properties:
+###  Container Properties
+Defines the layout type with the following column split up, either full-width, half | half, one-third | two-third, two-third | one-third and third | third | third. 
+### Common Properties
+1. ./backgroundImageReference - defines the container background image.
+1. ./backgroundColor - defines the container background color.
+1. ./id - defines the component HTML ID attribute.
+
