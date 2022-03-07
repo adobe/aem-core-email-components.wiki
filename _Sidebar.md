@@ -3,3 +3,4 @@
 * [CSS Inliner rewriter: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/CSS-Inliner-rewriter:-Technical-documentation)
 * [Integrate CSS Styles Inliner code from EL project: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Integrate-CSS-Styles-Inliner-code-from-EL-project:-Technical-documentation)
 * [HTML sanitizing: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/HTML-sanitizing:-Technical-documentation)
+* [Text component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Text-component:-Technical-documentation)
