@@ -17,7 +17,8 @@ These components offer marketing practitioners the possibility to create the con
 ## Upcoming releases:
 
 ### V0.3 (scheduled 03/09)
-* Container component: https://github.com/adobe/aem-core-email-components/issues/4
+* Container component: https://github.com/adobe/aem-core-email-components/issues/4 
+    * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/Container-Component-(Technical-Documentation)
 * Text component: https://github.com/adobe/aem-core-email-components/issues/5
 
 ### V0.4 (scheduled 03/23)
