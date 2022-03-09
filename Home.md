@@ -26,11 +26,12 @@ These components offer marketing practitioners the possibility to create the con
 
 ### V0.4 (scheduled 03/23)
 * Image component: https://github.com/adobe/aem-core-email-components/issues/6
-* Title component: https://github.com/adobe/aem-core-email-components/issues/8
-* Content Fragment component: https://github.com/adobe/aem-core-email-components/issues/10
-* Experience Fragment component: https://github.com/adobe/aem-core-email-components/issues/11
+* Segmentation component: https://github.com/adobe/aem-core-email-components/issues/12
 
 ### V0.5 (scheduled 04/06)
+* Title component: https://github.com/adobe/aem-core-email-components/issues/8
+* Content Fragment component: https://github.com/adobe/aem-core-email-components/issues/10
+* Experience Fragment component: https://github.com/adobe/aem-core-email-components/issues/11 
 * Button component: https://github.com/adobe/aem-core-email-components/issues/7
 * Teaser component: https://github.com/adobe/aem-core-email-components/issues/9
-* Segmentation component: https://github.com/adobe/aem-core-email-components/issues/12
+
