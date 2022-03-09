@@ -12,6 +12,7 @@ These components offer marketing practitioners the possibility to create the con
 * Text component: https://github.com/adobe/aem-core-email-components/issues/5
     * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/Text-component:-Technical-documentation
 * Moved Email header component to page properties: https://github.com/adobe/aem-core-email-components/issues/38
+    * RTE Personalization: https://github.com/adobe/aem-core-email-components/wiki/RTE-Personalization
 
 ## Past releases:
 
