@@ -6,21 +6,22 @@ These components offer marketing practitioners the possibility to create the con
 
 ## Current release:
 
+### V0.3 (scheduled 03/09)
+* Container component: https://github.com/adobe/aem-core-email-components/issues/4 
+    * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/Container-Component-(Technical-Documentation)
+* Text component: https://github.com/adobe/aem-core-email-components/issues/5
+    * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/Text-component:-Technical-documentation
+* Moved Email header component to page properties: https://github.com/adobe/aem-core-email-components/issues/38
+
+## Past releases:
+
 ###  V0.2 (scheduled 02/23)
 * Page component: https://github.com/adobe/aem-core-email-components/issues/3
 * Push content from AEM to ACC: https://github.com/adobe/aem-core-email-components/issues/18
     * This will not be part of the AEM Core Email Components project, but of AEM Service Pack 6.5.12
     * For details on how to connect AEM with ACC, please check https://github.com/adobe/aem-core-email-components/wiki/Integrating-AEM-with-ACC
 
-## Past releases:
-
 ## Upcoming releases:
-
-### V0.3 (scheduled 03/09)
-* Container component: https://github.com/adobe/aem-core-email-components/issues/4 
-    * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/Container-Component-(Technical-Documentation)
-* Text component: https://github.com/adobe/aem-core-email-components/issues/5
-    * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/Text-component:-Technical-documentation
 
 ### V0.4 (scheduled 03/23)
 * Image component: https://github.com/adobe/aem-core-email-components/issues/6
