@@ -15,6 +15,5 @@ The following properties are written to JCR for this Segmentation component and 
 
 * ./activeItem - defines the name of the item that is active by default.
 * ./id - defines the component HTML ID attribute.
-* ./accessibilityLabel - defines an accessibility label for the tabs.
-The edit dialog also allows editing of Tabs items (adding, removing, naming, re-ordering).
+
 
