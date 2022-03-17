@@ -16,4 +16,5 @@ The following properties are written to JCR for this Segmentation component and 
 * ./activeItem - defines the name of the item that is active by default.
 * ./id - defines the component HTML ID attribute.
 
-
+## Client Libraries
+The component provides a core.wcm.components.tabs.v1 client library category that contains a recommended base CSS styling and JavaScript component. It should be added to a relevant site client library using the embed property.
