@@ -6,3 +6,4 @@
 * [RTE personalization](https://github.com/adobe/aem-core-email-components/wiki/RTE-Personalization)
 * [Container Component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Container-Component-(Technical-Documentation))
 * [Text component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Text-component:-Technical-documentation)
+* [UrlMapperService: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/UrlMapperService:-Technical-documentation)
