@@ -13,7 +13,7 @@ The changes are:
 4. The image URL in the "src" HTML attribute is now absolute (see [UrlMapperService: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/UrlMapperService:-Technical-documentation) for details).
 
 ## Best practices for image size in emails
-According to [statcounter](https://gs.statcounter.com/screen-resolution-stats), the most common resolutions (across all platforms) as on February 2022 are 1920*1080 (9.04%) and 1366x768 (7.35%). Given that, the width of 1280 (default for the Image component) is perfectly in the range, so it should be fine.
+According to [statcounter](https://gs.statcounter.com/screen-resolution-stats#monthly-202201-202203), the most common resolutions (across all platforms) between January and March 2022 are 1920*1080 (9.04% to 9.43%) and 1366x768 (7.35% to 7.57%). Given that, the width of 1280 (default for the Image component) is perfectly in the range, so it should be fine.
 
 ## Tests and coverage
 The ImageIT class is the Selenium test class. It verifies that the image renders correctly when a fixed width is selected and when the scale is set to full size. In both cases, it checks that the "src" HTML attribute of the image contains an absolute URL.
