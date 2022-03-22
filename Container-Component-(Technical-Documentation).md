@@ -17,3 +17,5 @@ Defines the layout type with the following column split up, either full-width, h
 1. ./backgroundColor - defines the container background color.
 1. ./id - defines the component HTML ID attribute.
 
+Client Libraries
+The component provides a core.email.components.container client library category that contains a recommended base CSS styling and JavaScript component. It should be added to a relevant site client library using the embed property.
