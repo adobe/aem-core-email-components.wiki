@@ -12,7 +12,8 @@ These components offer marketing practitioners the possibility to create the con
 * Image component: https://github.com/adobe/aem-core-email-components/issues/6
     * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/Image-component:-Technical-documentation
 * Segmentation component: https://github.com/adobe/aem-core-email-components/issues/12
-    * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/Segmentation-component-(Technical-Documentation) https://github.com/adobe/aem-core-email-components/wiki/Segmentation-Item-component-(Technical-Documentation)
+    * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/Segmentation-component-(Technical-Documentation)
+    * Technical documentation Segmentation Item: https://github.com/adobe/aem-core-email-components/wiki/Segmentation-Item-component-(Technical-Documentation)
 * Externalize URLs: https://github.com/adobe/aem-core-email-components/issues/33
     * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/UrlMapperService:-Technical-documentation
 
