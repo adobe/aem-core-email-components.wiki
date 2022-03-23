@@ -8,3 +8,4 @@
 * [Text component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Text-component:-Technical-documentation)
 * [UrlMapperService: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/UrlMapperService:-Technical-documentation)
 * [Image component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Image-component:-Technical-documentation)
+* [Segmentation component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Segmentation-component-(Technical-Documentation))
