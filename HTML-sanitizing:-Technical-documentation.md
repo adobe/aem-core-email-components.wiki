@@ -17,7 +17,7 @@ Both methods also takes an **HtmlSanitizingMode** object as parameter, which is 
 2. _REMOVE_SCRIPT_TAGS_ONLY_: only the "script" HTML tags will be removed from resulting page
 3. _FULL_: "scrip" HTML tags and particular HTML attributes (see the paragraph "XSS prevention") will be removed from resulting page
 
-Its execution is embedded in **StylesInlinerServiceImpl**. When invoking it via servlet, the execution mode can be selected in **StylesInlinerContextAwareConfiguration** (property **htmlSanitizingMode**, default value: _FULL_).
+Its execution is embedded in **StylesInlinerServiceImpl**. When invoking it via servlet, the execution mode can be selected in EmailPage page properties ("HTML sanitizing mode" field, default value: _FULL_).
 
 ## XSS prevention
 To make HTML pages more secure, the utility removes all HTML attributes that can contain malicious JavaScript code. According with [Cross-site scripting (XSS) cheat sheet](https://portswigger.net/web-security/cross-site-scripting/cheat-sheet), the project contains 2 resource files:
