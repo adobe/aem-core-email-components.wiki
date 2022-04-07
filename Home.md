@@ -6,6 +6,15 @@ These components offer marketing practitioners the possibility to create the con
 
 ## Current release:
 
+### V0.5 (scheduled 04/06)
+* Title component: https://github.com/adobe/aem-core-email-components/issues/8
+* Content Fragment component: https://github.com/adobe/aem-core-email-components/issues/10
+* Experience Fragment component: https://github.com/adobe/aem-core-email-components/issues/11 
+* Button component: https://github.com/adobe/aem-core-email-components/issues/7
+* Teaser component: https://github.com/adobe/aem-core-email-components/issues/9
+
+## Past releases:
+
 ### V0.4 (scheduled 03/23)
 * Integration AEM -> ACC
     * Technical documentation: Integrating AEM with ACC
@@ -16,8 +25,6 @@ These components offer marketing practitioners the possibility to create the con
     * Technical documentation Segmentation Item: https://github.com/adobe/aem-core-email-components/wiki/Segmentation-Item-component-(Technical-Documentation)
 * Externalize URLs: https://github.com/adobe/aem-core-email-components/issues/33
     * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/UrlMapperService:-Technical-documentation
-
-## Past releases:
 
 ### V0.3 (released 03/09)
 * Container component: https://github.com/adobe/aem-core-email-components/issues/4 
@@ -35,10 +42,13 @@ These components offer marketing practitioners the possibility to create the con
 
 ## Upcoming releases:
 
-### V0.5 (scheduled 04/06)
+### V0.6 (scheduled 04/20)
 * Title component: https://github.com/adobe/aem-core-email-components/issues/8
 * Content Fragment component: https://github.com/adobe/aem-core-email-components/issues/10
 * Experience Fragment component: https://github.com/adobe/aem-core-email-components/issues/11 
 * Button component: https://github.com/adobe/aem-core-email-components/issues/7
 * Teaser component: https://github.com/adobe/aem-core-email-components/issues/9
+* Update status section: https://github.com/adobe/aem-core-email-components/issues/62
+* Provide content structure: https://github.com/adobe/aem-core-email-components/issues/60
+* Component HTML Markup: https://github.com/adobe/aem-core-email-components/issues/20 https://github.com/adobe/aem-core-email-components/issues/23
 
