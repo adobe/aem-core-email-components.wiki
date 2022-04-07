@@ -7,11 +7,15 @@ These components offer marketing practitioners the possibility to create the con
 ## Current release:
 
 ### V0.5 (scheduled 04/06)
-* Title component: https://github.com/adobe/aem-core-email-components/issues/8
-* Content Fragment component: https://github.com/adobe/aem-core-email-components/issues/10
-* Experience Fragment component: https://github.com/adobe/aem-core-email-components/issues/11 
-* Button component: https://github.com/adobe/aem-core-email-components/issues/7
-* Teaser component: https://github.com/adobe/aem-core-email-components/issues/9
+* Fix RTE personalization in Text component: https://github.com/adobe/aem-core-email-components/issues/61
+* Segmentation Component - no "default" option (like Targeting Mode): https://github.com/adobe/aem-core-email-components/issues/66
+* Remove CaConfig for StylesInliner and move its options to EmailPage properties: https://github.com/adobe/aem-core-email-components/issues/79
+* Style Inliner inlines the generic styles instead of specific one: https://github.com/adobe/aem-core-email-components/issues/63
+* Style inliner: always call it when displaying page in "wcmmode=disabled": https://github.com/adobe/aem-core-email-components/issues/75
+* Segmentation Component - Adobe Campaign Classic is unable to evaluate the segmentation conditions: https://github.com/adobe/aem-core-email-components/issues/71
+* Multiple Javascript errors when loading a page in editor.html: https://github.com/adobe/aem-core-email-components/issues/64
+* Container Component - loads with 0px width: https://github.com/adobe/aem-core-email-components/issues/69
+* Segmentation Component - Tabs are not appearing as Tabs: https://github.com/adobe/aem-core-email-components/issues/65
 
 ## Past releases:
 
