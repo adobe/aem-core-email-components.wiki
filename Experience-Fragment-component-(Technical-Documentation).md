@@ -1,4 +1,3 @@
-# Experience Fragment
 Experience fragment component written in HTL that renders an experience fragment variation.
 
 ## Features
