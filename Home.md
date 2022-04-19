@@ -10,7 +10,9 @@ These components offer marketing practitioners the possibility to create the con
 * Title component: https://github.com/adobe/aem-core-email-components/issues/8
     * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/Title-component:-Technical-documentation
 * Content Fragment component: https://github.com/adobe/aem-core-email-components/issues/10
+    * https://github.com/adobe/aem-core-email-components/wiki/Content-Fragment-(Technical-Documentation)
 * Experience Fragment component: https://github.com/adobe/aem-core-email-components/issues/11 
+    * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/Experience-Fragment-component-(Technical-Documentation)
 
 ## Past releases:
 
