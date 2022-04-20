@@ -10,3 +10,4 @@
 * [Image component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Image-component:-Technical-documentation)
 * [Segmentation component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Segmentation-component-(Technical-Documentation))
 * [Title component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Title-component:-Technical-documentation)
+* [Button component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Button-component:-Technical-documentation)
