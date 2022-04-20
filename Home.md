@@ -14,6 +14,8 @@ These components offer marketing practitioners the possibility to create the con
 * Experience Fragment component: https://github.com/adobe/aem-core-email-components/issues/11 
     * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/Experience-Fragment-component-(Technical-Documentation)
 * Provide content structure: https://github.com/adobe/aem-core-email-components/issues/60
+* Button component: https://github.com/adobe/aem-core-email-components/issues/7
+    * Technical documentation: https://github.com/adobe/aem-core-email-components/wiki/Button-component:-Technical-documentation
 
 ## Past releases:
 
@@ -56,7 +58,6 @@ These components offer marketing practitioners the possibility to create the con
 ## Upcoming releases:
 
 ### V0.7 (scheduled 05/04)
-* Button component: https://github.com/adobe/aem-core-email-components/issues/7
 * Teaser component: https://github.com/adobe/aem-core-email-components/issues/9
 * Update status section: https://github.com/adobe/aem-core-email-components/issues/62
 * Component HTML Markup: https://github.com/adobe/aem-core-email-components/issues/20 https://github.com/adobe/aem-core-email-components/issues/23
