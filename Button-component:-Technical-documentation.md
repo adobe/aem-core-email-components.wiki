@@ -1,4 +1,4 @@
-# Title component
+# Button component
 ## Overview
 
 This document is intended to provide information about the Button Component for the email page with personalization plugin integration. 
