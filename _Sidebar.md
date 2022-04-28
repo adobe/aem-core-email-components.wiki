@@ -11,3 +11,4 @@
 * [Segmentation component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Segmentation-component-(Technical-Documentation))
 * [Title component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Title-component:-Technical-documentation)
 * [Button component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Button-component:-Technical-documentation)
+* [Wrapper DIV remover: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Wrapper-DIV-remover:-Technical-documentation)
