@@ -6,11 +6,26 @@ These components offer marketing practitioners the possibility to create the con
 
 ## Current release:
 
+### V0.9 (scheduled 06/01)
+* Title Component - incorrect link when using campaign RTE Plugin https://github.com/adobe/aem-core-email-components/issues/129
+* Button Component - incorrect link when using campaign RTE Plugin https://github.com/adobe/aem-core-email-components/issues/131
+* Define and update HTML markup for text, image, button, title & teaser components https://github.com/adobe/aem-core-email-components/issues/23
+* Provide content structure https://github.com/adobe/aem-core-email-components/issues/60
+* Add JavaDocs to all exposed packages, methods and constants https://github.com/adobe/aem-core-email-components/issues/108
+* Container Component - Unable to specify Policy for child components https://github.com/adobe/aem-core-email-components/issues/76
+* Container component - column policy https://github.com/adobe/aem-core-email-components/issues/125
+
+## Past releases:
+
+### V0.8 (scheduled 05/18)
+* Update and Rename Container Component https://github.com/adobe/aem-core-email-components/issues/90
+* Features/teaser component https://github.com/adobe/aem-core-email-components/issues/9
+* Features/update link title https://github.com/adobe/aem-core-email-components/issues/104
+* Create Component Versions https://github.com/adobe/aem-core-email-components/issues/106
+
 ### V0.7 (scheduled 05/04)
 * Update status section: https://github.com/adobe/aem-core-email-components/issues/62
 * Component HTML Markup: https://github.com/adobe/aem-core-email-components/issues/20
-
-## Past releases:
 
 ### V0.6 (scheduled 04/20)
 * Title component: https://github.com/adobe/aem-core-email-components/issues/8
