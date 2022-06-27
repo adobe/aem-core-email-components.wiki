@@ -12,12 +12,9 @@ It exposes 2 different public methods:
 1. _sanitizeHtml_: takes raw HTML as input and returns sanitized HTML
 2. _sanitizeDocument_: takes a Document (previously parsed with Jsoup) as input, and returns a sanitized Document
 
-Both methods also takes an **HtmlSanitizingMode** object as parameter, which is an enum that selects the execution mode of the utility:
-1. _NONE_: no sanitizing
-2. _REMOVE_SCRIPT_TAGS_ONLY_: only the "script" HTML tags will be removed from resulting page
-3. _FULL_: "scrip" HTML tags and particular HTML attributes (see the paragraph "XSS prevention") will be removed from resulting page
+Both methods perform the "full" HTML sanitization, which means that all HTML "script" tags and particular HTML attributes (see the paragraph "XSS prevention") will be removed from resulting page.
 
-Its execution is embedded in **StylesInlinerServiceImpl**. When invoking it via servlet, the execution mode can be selected in EmailPage page properties ("HTML sanitizing mode" field, default value: _FULL_).
+Its execution is embedded in **StylesInlinerServiceImpl**.
 
 ## XSS prevention
 To make HTML pages more secure, the utility removes all HTML attributes that can contain malicious JavaScript code. According with [Cross-site scripting (XSS) cheat sheet](https://portswigger.net/web-security/cross-site-scripting/cheat-sheet), the project contains 2 resource files:
@@ -32,4 +29,4 @@ At the time of creating this documentation, the update date of xss_tags.txt and 
 The class HtmlSanitizerTest is the JUnit test class. Tests that cover the features required for this utility are defined here. The code coverage (retrieved from Intellij Idea Coverage window) is:
 1. Class: 100%
 2. Method: 100%
-3. Lines: 87%
+3. Lines: 84%
