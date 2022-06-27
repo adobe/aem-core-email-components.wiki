@@ -34,9 +34,10 @@ Execution is automatically triggered by:
 3. The CSS style is parsed by **StyleTokenizer**
 4. The HTML page is fully sanitized (see https://github.com/adobe/aem-core-email-components/wiki/HTML-sanitizing:-Technical-documentation)
 5. Style is merged with HTML components by **StyleMerger**
-6. If there are CSS rules unmatched or non-inlinable, are added to the resulting HTML page in "style" tag
-7. Result is returned
-8. If any error occurs during these steps, a **StylesInlinerException** is thrown (it will wrap the original exception/error)
+6. Wrapper DIVs are removed (see https://github.com/adobe/aem-core-email-components/wiki/Wrapper-DIV-remover:-Technical-documentation)
+7. If there are CSS rules unmatched or non-inlinable, are added to the resulting HTML page in "style" tag
+8. Result is returned
+9. If any error occurs during these steps, a **StylesInlinerException** is thrown (it will wrap the original exception/error)
 
 ## Tests and coverage
 There are multiple jUnit classes that cover the features requested for the CSS Styles Inliner. The code coverage (retrieved from Intellij Idea Coverage window) is:
