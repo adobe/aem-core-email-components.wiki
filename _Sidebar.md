@@ -12,3 +12,4 @@
 * [Button component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Button-component:-Technical-documentation)
 * [Wrapper DIV remover: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Wrapper-DIV-remover:-Technical-documentation)
 * [Teaser component: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/Teaser-component:-Technical-documentation)
+* [HTML inliner: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/HTML-Inliner:-Technical-documentation)
