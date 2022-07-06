@@ -37,7 +37,7 @@ To create a new HTML inliner configuration, user must create a new JSON object w
 Where:
 1. CSS_PROPERTY_REGEX (string) is the target HTML element;
 2. CSS_PROPERTY_REGEX (string) is the regular expression to select the proper CSS property;
-3. CSS_PROPERTY_OUTPUT_REGEX (string) is the regular expression to select the value of the CSS property;
+3. CSS_PROPERTY_OUTPUT_REGEX (string) is the regular expression to select the value of the CSS property. It will be applied to the value part of the CSS property (for example, for the property "width: 500px", CSS_PROPERTY_OUTPUT_REGEX will be applied to the string "500px"). To get the full value of the CSS property, just use the regular expression **.***;
 4. HTML_ATTRIBUTE_NAME (string) is the name of the new HTML attribute to be created;
 5. OVERRIDE_IF_ALREADY_EXISTING (boolean) is _true_ if already existing HTML attributes should be overridden with HTML inliner results, _false_ otherwise. 
 
