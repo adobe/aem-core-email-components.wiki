@@ -26,13 +26,13 @@ The HTML inliner configuration is used for its execution to:
 
 To create a new HTML inliner configuration, user must create a new JSON object with the following structure:
 
-`{
-   "elementType":"**ELEMENT_TYPE**",
-   "cssPropertyRegEx":"**CSS_PROPERTY_REGEX**",
-   "cssPropertyOutputRegEx":"**CSS_PROPERTY_OUTPUT_REGEX**",
-   "htmlAttributeName":"**HTML_ATTRIBUTE_NAME**",
-   "overrideIfAlreadyExisting":**OVERRIDE_IF_ALREADY_EXISTING**
-}`
+> {
+>    "elementType":"**ELEMENT_TYPE**",
+>    "cssPropertyRegEx":"**CSS_PROPERTY_REGEX**",
+>    "cssPropertyOutputRegEx":"**CSS_PROPERTY_OUTPUT_REGEX**",
+>    "htmlAttributeName":"**HTML_ATTRIBUTE_NAME**",
+>    "overrideIfAlreadyExisting":**OVERRIDE_IF_ALREADY_EXISTING**
+> }
 
 Where:
 1. CSS_PROPERTY_REGEX (string) is the target HTML element;
