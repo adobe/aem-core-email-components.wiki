@@ -19,4 +19,5 @@ Defines the layout type with the following column split up, either full-width, h
 
 Client Libraries
 The component provides a core.email.components.container client library category that contains a recommended base CSS styling and JavaScript component. It should be added to a relevant site client library using the embed property.
+
 When using a proxy component of the container the cq:template folder from the container superType has to be copied.
