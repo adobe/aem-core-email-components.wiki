@@ -1,7 +1,7 @@
 In order to use the AEM Email Core Components to compose and send campaign content, you must first set up the integration between AEM and Adobe Campaign Classic. Configuration is needed in both AEM and Adobe Campaign Classic as described in the following documents.
 
 * AEM as a Cloud Service: [Integrating with Adobe Campaign Classic](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/integrating-campaign-classic.html)
-* AEM 6.5: [Integrating with Adobe Campaign Classic](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/integrating-campaign-classic.html)
+* AEM 6.5: [Integrating with Adobe Campaign Classic](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/campaignonpremise.html)
 
 Once you have the integration set up, see the following documents for a simplified demonstration of the workflow of creating campaign content in AEM and sending it using Adobe Campaign.
 
