@@ -1,8 +1,8 @@
-# HTML sanitizing
+# HTML Sanitizing
 
 ## Overview
 
-This document is intended to provide information about how HTML sanitizer utility works and what its expected behaviour is.
+This document provides information about how HTML sanitizer utility works and what its expected behavior is.
 
 ## Technical details
 
