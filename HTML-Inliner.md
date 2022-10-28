@@ -1,8 +1,8 @@
-# HTML inliner
+# HTML Inliner
 
 ## Overview
 
-This document is intended to provide information about how HTML inliner utility works and what its expected behaviour is.
+This document provides information about how HTML inliner utility works and what its expected behavior is.
 
 ## Technical details
 
