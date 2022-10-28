@@ -1,8 +1,8 @@
-# Wrapper DIV remover
+# Wrapper DIV Remover
 
 ## Overview
 
-This document is intended to provide information about how wrapper DIV remover utility works and what its expected behaviour is.
+This document provides information about how wrapper DIV remover utility works and what its expected behavior is.
 
 ## Technical details
 
