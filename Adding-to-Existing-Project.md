@@ -9,7 +9,7 @@ Integrating the Email Core Components into an existing project consists of four 
 1. Add Core Email Components dependencies to `all` package.
 1. Add proxy components for the Email Core Components.
 1. Add an email clientlib to include the Email Core Component styles.
-1. Add some sample content.
+1. Add sample content.
 
 This wiki provides example code for each step and assumes basic familiarity with AEM development projects. The code is based on the [AEM Project Archetype.](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/developing/archetype/overview.html)
 
@@ -191,7 +191,7 @@ Create template types using the components.
 
 ### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/template-types/email/initial/.content.xml
 
-Create initial content for your templates.
+Create initial content for your template types.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -205,7 +205,7 @@ Create initial content for your templates.
 
 ### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/template-types/email/policies/.content.xml
 
-Create policies for your templates.
+Create policies for your template types.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -224,7 +224,7 @@ Create policies for your templates.
 
 ### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/template-types/email/structure/.content.xml
 
-Add structure to your template.
+Add structure to your template types.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -288,7 +288,7 @@ Update the template policy.
 
 ### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/templates/email-content/initial/.content.xml
 
-Define initial content.
+Define initial content for the templates.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -326,7 +326,7 @@ Define initial content.
 
 ### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/templates/email-content/policies/.content.xml
 
-Add policies again.
+Add policies for your templates.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -366,7 +366,7 @@ Add policies again.
 
 ### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/templates/email-content/structure/.content.xml
 
-Add more structure.
+Add structure to your email templates.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -390,7 +390,7 @@ Add more structure.
 
 ### ui.content/src/main/content/jcr_root/content/campaigns/.content.xml
 
-Create content
+Add folder to hold your campaign content.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -401,7 +401,7 @@ Create content
 
 ### ui.content/src/main/content/jcr_root/content/campaigns/<yoursite>/.content.xml
 
-More content
+Add content to your campaign folder.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -425,7 +425,7 @@ More content
 
 ### ui.content/src/main/content/jcr_root/content/campaigns/<yoursite>/master/.content.xml
 
-Yet more content
+Add content to the language master.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -477,7 +477,7 @@ Add content for the email spender.
 
 ### ui.content/src/main/content/jcr_root/content/campaigns/<yoursite>/master/core-email-spender/email-page/.content.xml
 
-Add more content for the email spender.
+Add content for the email spender page.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
