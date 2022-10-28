@@ -118,3 +118,21 @@ Add your CSS and JS to the following files:
 
 ## Add Some Sample Content
 
+Finally, you need to add some sample content that makes use of the Email Core Components via your proxy components.
+
+### ui.content/src/main/content/META-INF/vault/filter.xml
+
+Make sure that you update your vault filter to include the Email Core Components.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <workspaceFilter version="1.0">
+     <filter root="/conf/myemailsite" mode="merge"/>
+     <filter root="/content/myemailsite" mode="merge"/>
+     <filter root="/content/campaigns/myemailsite" mode="merge"/>
+     <filter root="/content/dam/myemailsite/asset.jpg" mode="merge"/>
+     <filter root="/content/experience-fragments/<yoursite>" mode="merge"/>
+ </workspaceFilter>
+```
+
+### 
