@@ -135,7 +135,7 @@ Make sure that you update your vault filter to include the Email Core Components
  </workspaceFilter>
 ```
 
-### ui.content/src/main/content/jcr_root/conf/myemailsite/settings/wcm/policies/.content.xml
+### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/policies/.content.xml
 
 Create the necessary policies for your components.
 
@@ -172,7 +172,7 @@ Create the necessary policies for your components.
 ...
 ```
 
-### src/main/content/jcr_root/conf/myemailsite/settings/wcm/template-types/email/.content.xml
+### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/template-types/email/.content.xml
 
 Create template types using the components.
 
@@ -189,7 +189,7 @@ Create template types using the components.
  </jcr:root>
 ```
 
-### /content/jcr_root/conf/myemailsite/settings/wcm/template-types/email/initial/.content.xml
+### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/template-types/email/initial/.content.xml
 
 Create initial content for your templates.
 
@@ -199,11 +199,11 @@ Create initial content for your templates.
            jcr:primaryType="cq:Page">
      <jcr:content
          jcr:primaryType="cq:PageContent"
-         sling:resourceType="myemailsite/components/email/page"/>
+         sling:resourceType="<yoursite>/components/email/page"/>
  </jcr:root>
 ```
 
-### content/jcr_root/conf/myemailsite/settings/wcm/template-types/email/policies/.content.xml
+### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/template-types/email/policies/.content.xml
 
 Create policies for your templates.
 
@@ -222,7 +222,7 @@ Create policies for your templates.
  </jcr:root>
 ```
 
-### content/jcr_root/conf/myemailsite/settings/wcm/template-types/email/structure/.content.xml
+### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/template-types/email/structure/.content.xml
 
 Add structure to your template.
 
@@ -240,7 +240,7 @@ Add structure to your template.
  </jcr:root>
 ```
 
-### ./main/content/jcr_root/conf/myemailsite/settings/wcm/templates/email-content/.content.xml
+### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/templates/email-content/.content.xml
 
 Add content to your templates.
 
@@ -252,14 +252,14 @@ Add content to your templates.
      <jcr:content
          cq:lastModified="{Date}2022-06-02T16:21:11.920+02:00"
          cq:lastModifiedBy="admin"
-         cq:templateType="/conf/myemailsite/settings/wcm/template-types/email"
+         cq:templateType="/conf/<yoursite>/settings/wcm/template-types/email"
          jcr:primaryType="cq:PageContent"
          jcr:title="Email Template"
          status="enabled"/>
  </jcr:root>
 ```
 
-### .in/content/jcr_root/conf/myemailsite/settings/wcm/templates/email-content/_rep_policy.xml
+### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/templates/email-content/_rep_policy.xml
 
 Update the template policy.
 
@@ -286,7 +286,7 @@ Update the template policy.
  </jcr:root>
 ```
 
-### ntent/jcr_root/conf/myemailsite/settings/wcm/templates/email-content/initial/.content.xml
+### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/templates/email-content/initial/.content.xml
 
 Define initial content.
 
@@ -296,7 +296,7 @@ Define initial content.
      xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
      jcr:primaryType="cq:Page">
      <jcr:content
-         cq:template="/conf/myemailsite/settings/wcm/templates/email-content"
+         cq:template="/conf/<yoursite>/settings/wcm/templates/email-content"
          jcr:primaryType="cq:PageContent"
          sling:resourceType="myemailsite/components/email/page"
          acMapping="mapRecipient"
@@ -324,7 +324,7 @@ Define initial content.
  </jcr:root>
 ```
 
-### tent/jcr_root/conf/myemailsite/settings/wcm/templates/email-content/policies/.content.xml
+### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/templates/email-content/policies/.content.xml
 
 Add policies again.
 
@@ -336,7 +336,7 @@ Add policies again.
      <jcr:content
          cq:lastModified="{Date}2022-06-02T15:52:20.366+02:00"
          cq:lastModifiedBy="admin"
-         cq:policy="myemailsite/components/email/page/policy"
+         cq:policy="<yoursite>/components/email/page/policy"
          jcr:primaryType="nt:unstructured"
          sling:resourceType="wcm/core/components/policies/mappings">
          <root
@@ -364,7 +364,7 @@ Add policies again.
  </jcr:root>
 ```
 
-### ent/jcr_root/conf/myemailsite/settings/wcm/templates/email-content/structure/.content.xml
+### ui.content/src/main/content/jcr_root/conf/<yoursite>/settings/wcm/templates/email-content/structure/.content.xml
 
 Add more structure.
 
@@ -374,7 +374,7 @@ Add more structure.
      xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
      jcr:primaryType="cq:Page">
      <jcr:content
-         cq:template="/conf/myemailsite/settings/wcm/templates/email-content"
+         cq:template="/conf/<yoursite>/settings/wcm/templates/email-content"
          jcr:primaryType="cq:PageContent"
          sling:resourceType="myemailsite/components/email/page"
          acMapping="mapRecipient"
@@ -399,7 +399,7 @@ Create content
      jcr:primaryType="sling:Folder"/>
 ```
 
-### ui.content/src/main/content/jcr_root/content/campaigns/myemailsite/.content.xml
+### ui.content/src/main/content/jcr_root/content/campaigns/<yoursite>/.content.xml
 
 More content
 
@@ -423,7 +423,7 @@ More content
  </jcr:root>
 ```
 
-### ui.content/src/main/content/jcr_root/content/campaigns/myemailsite/master/.content.xml
+### ui.content/src/main/content/jcr_root/content/campaigns/<yoursite>/master/.content.xml
 
 Yet more content
 
@@ -447,7 +447,7 @@ Yet more content
  </jcr:root>
 ```
 
-### ain/content/jcr_root/content/campaigns/myemailsite/master/core-email-spender/.content.xml
+### ui.content/src/main/content/jcr_root/content/campaigns/<yoursite>/master/core-email-spender/.content.xml
 
 Add content for the email spender.
 
@@ -475,7 +475,7 @@ Add content for the email spender.
  </jcr:root>
 ```
 
-### ../jcr_root/content/campaigns/myemailsite/master/core-email-spender/email-page/.content.xml
+### ui.content/src/main/content/jcr_root/content/campaigns/<yoursite>/master/core-email-spender/email-page/.content.xml
 
 Add more content for the email spender.
 
@@ -486,10 +486,10 @@ Add more content for the email spender.
      <jcr:content
          cq:lastModified="{Date}2022-03-10T21:07:32.411Z"
          cq:lastModifiedBy="admin"
-         cq:template="/conf/myemailsite/settings/wcm/templates/email-content"
+         cq:template="/conf/<yoursite>/settings/wcm/templates/email-content"
          jcr:primaryType="cq:PageContent"
          jcr:title="E-Mail Test Page"
-         sling:resourceType="myemailsite/components/email/page"
+         sling:resourceType="<yoursite>/components/email/page"
          acMapping="mapRecipient"
          acTemplateId="mailAEMContent"
          acTemplateLabel="Email delivery with AEM content">
