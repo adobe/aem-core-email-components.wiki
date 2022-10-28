@@ -135,4 +135,382 @@ Make sure that you update your vault filter to include the Email Core Components
  </workspaceFilter>
 ```
 
-### 
+### ui.content/src/main/content/jcr_root/conf/myemailsite/settings/wcm/policies/.content.xml
+
+Create the necessary policies for your components.
+
+```
+...
+<wcm jcr:primaryType="nt:unstructured">
+         <foundation jcr:primaryType="nt:unstructured">
+             <components jcr:primaryType="nt:unstructured">
+                 <responsivegrid jcr:primaryType="nt:unstructured">
+                     <policy_email_structure
+                         jcr:primaryType="nt:unstructured"
+                         jcr:title="Core Email Components Examples - Structure"
+                         sling:resourceType="wcm/core/components/policy/policy"
+                         components="[group:My E-Mail enabled Site - E-Mail]">
+                         <jcr:content jcr:primaryType="nt:unstructured"/>
+                     </policy_email_structure>
+                 </responsivegrid>
+             </components>
+         </foundation>
+     </wcm>
+...
+ <email jcr:primaryType="nt:unstructured">
+                 <page jcr:primaryType="nt:unstructured">
+                     <policy
+                         jcr:description="Includes the required client libraries."
+                         jcr:primaryType="nt:unstructured"
+                         jcr:title="E-Mail Page"
+                         sling:resourceType="wcm/core/components/policy/policy"
+                         clientlibs="[myemailsite.email]">
+                         <jcr:content jcr:primaryType="nt:unstructured"/>
+                     </policy>
+                 </page>
+             </email>
+...
+```
+
+### src/main/content/jcr_root/conf/myemailsite/settings/wcm/template-types/email/.content.xml
+
+Create template types using the components.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <jcr:root xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0"
+           jcr:mixinTypes="[mix:lockable]"
+           jcr:primaryType="cq:Template"
+           ranking="{Long}1">
+     <jcr:content
+         jcr:primaryType="cq:PageContent"
+         jcr:title="Email"
+         acMapping="mapRecipient"/>
+ </jcr:root>
+```
+
+### /content/jcr_root/conf/myemailsite/settings/wcm/template-types/email/initial/.content.xml
+
+Create initial content for your templates.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0"
+           jcr:primaryType="cq:Page">
+     <jcr:content
+         jcr:primaryType="cq:PageContent"
+         sling:resourceType="myemailsite/components/email/page"/>
+ </jcr:root>
+```
+
+### content/jcr_root/conf/myemailsite/settings/wcm/template-types/email/policies/.content.xml
+
+Create policies for your templates.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+           jcr:primaryType="cq:Page">
+     <jcr:content
+         jcr:primaryType="nt:unstructured"
+         sling:resourceType="wcm/core/components/policies/mappings">
+         <root
+             cq:policy="wcm/foundation/components/responsivegrid/content-default"
+             jcr:primaryType="nt:unstructured"
+             sling:resourceType="wcm/core/components/policies/mapping"/>
+     </jcr:content>
+ </jcr:root>
+```
+
+### content/jcr_root/conf/myemailsite/settings/wcm/template-types/email/structure/.content.xml
+
+Add structure to your template.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+           jcr:primaryType="cq:Page">
+     <jcr:content
+         jcr:primaryType="cq:PageContent"
+         sling:resourceType="core-email-components-examples/components/page">
+         <root
+             jcr:primaryType="nt:unstructured"
+             sling:resourceType="wcm/foundation/components/responsivegrid"/>
+     </jcr:content>
+ </jcr:root>
+```
+
+### ./main/content/jcr_root/conf/myemailsite/settings/wcm/templates/email-content/.content.xml
+
+Add content to your templates.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <jcr:root xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:rep="internal"
+     jcr:mixinTypes="[rep:AccessControllable]"
+     jcr:primaryType="cq:Template">
+     <jcr:content
+         cq:lastModified="{Date}2022-06-02T16:21:11.920+02:00"
+         cq:lastModifiedBy="admin"
+         cq:templateType="/conf/myemailsite/settings/wcm/template-types/email"
+         jcr:primaryType="cq:PageContent"
+         jcr:title="Email Template"
+         status="enabled"/>
+ </jcr:root>
+```
+
+### .in/content/jcr_root/conf/myemailsite/settings/wcm/templates/email-content/_rep_policy.xml
+
+Update the template policy.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <jcr:root xmlns:crx="http://www.day.com/crx/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:rep="internal"
+     jcr:primaryType="rep:ACL">
+     <allow
+         jcr:primaryType="rep:GrantACE"
+         rep:principalName="everyone"
+         rep:privileges="{Name}[jcr:read]"/>
+     <allow1
+         jcr:primaryType="rep:GrantACE"
+         rep:principalName="content-authors"
+         rep:privileges="{Name}[crx:replicate]"/>
+     <allow2
+         jcr:primaryType="rep:GrantACE"
+         rep:principalName="template-authors"
+         rep:privileges="{Name}[jcr:versionManagement,rep:write,crx:replicate,jcr:lockManagement]"/>
+     <allow3
+         jcr:primaryType="rep:GrantACE"
+         rep:principalName="version-manager-service"
+         rep:privileges="{Name}[jcr:versionManagement,rep:write]"/>
+ </jcr:root>
+```
+
+### ntent/jcr_root/conf/myemailsite/settings/wcm/templates/email-content/initial/.content.xml
+
+Define initial content.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0"
+     xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+     jcr:primaryType="cq:Page">
+     <jcr:content
+         cq:template="/conf/myemailsite/settings/wcm/templates/email-content"
+         jcr:primaryType="cq:PageContent"
+         sling:resourceType="myemailsite/components/email/page"
+         acMapping="mapRecipient"
+         acTemplateId="mailAEMContent"
+         acTemplateLabel="Email delivery with AEM content">
+         <root
+             jcr:primaryType="nt:unstructured"
+             sling:resourceType="wcm/foundation/components/responsivegrid">
+             <container
+                 jcr:primaryType="nt:unstructured"
+                 sling:resourceType="myemailsite/components/email/container"
+                 layout="3-3">
+                 <col-0
+                     jcr:primaryType="nt:unstructured"
+                     sling:resourceType="wcm/foundation/components/responsivegrid"/>
+                 <col-1
+                     jcr:primaryType="nt:unstructured"
+                     sling:resourceType="wcm/foundation/components/responsivegrid"/>
+                 <col-2
+                     jcr:primaryType="nt:unstructured"
+                     sling:resourceType="wcm/foundation/components/responsivegrid"/>
+             </container>
+         </root>
+     </jcr:content>
+ </jcr:root>
+```
+
+### tent/jcr_root/conf/myemailsite/settings/wcm/templates/email-content/policies/.content.xml
+
+Add policies again.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0"
+     xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+     jcr:primaryType="cq:Page">
+     <jcr:content
+         cq:lastModified="{Date}2022-06-02T15:52:20.366+02:00"
+         cq:lastModifiedBy="admin"
+         cq:policy="myemailsite/components/email/page/policy"
+         jcr:primaryType="nt:unstructured"
+         sling:resourceType="wcm/core/components/policies/mappings">
+         <root
+             cq:policy="wcm/foundation/components/responsivegrid/policy_email_structure"
+             jcr:primaryType="nt:unstructured"
+             sling:resourceType="wcm/core/components/policies/mapping">
+             <container
+                 jcr:primaryType="nt:unstructured"
+                 sling:resourceType="wcm/core/components/policies/mapping">
+                 <col-0
+                     cq:policy="wcm/foundation/components/responsivegrid/policy_column"
+                     jcr:primaryType="nt:unstructured"
+                     sling:resourceType="wcm/core/components/policies/mapping"/>
+                 <col-1
+                     cq:policy="wcm/foundation/components/responsivegrid/policy_column"
+                     jcr:primaryType="nt:unstructured"
+                     sling:resourceType="wcm/core/components/policies/mapping"/>
+                 <col-2
+                     cq:policy="wcm/foundation/components/responsivegrid/policy_column"
+                     jcr:primaryType="nt:unstructured"
+                     sling:resourceType="wcm/core/components/policies/mapping"/>
+             </container>
+         </root>
+     </jcr:content>
+ </jcr:root>
+```
+
+### ent/jcr_root/conf/myemailsite/settings/wcm/templates/email-content/structure/.content.xml
+
+Add more structure.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0"
+     xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+     jcr:primaryType="cq:Page">
+     <jcr:content
+         cq:template="/conf/myemailsite/settings/wcm/templates/email-content"
+         jcr:primaryType="cq:PageContent"
+         sling:resourceType="myemailsite/components/email/page"
+         acMapping="mapRecipient"
+         acTemplateId="mailAEMContent"
+         acTemplateLabel="Email delivery with AEM content">
+         <root
+             jcr:primaryType="nt:unstructured"
+             sling:resourceType="wcm/foundation/components/responsivegrid"
+             editable="{Boolean}true"/>
+     </jcr:content>
+ </jcr:root>
+```
+
+### ui.content/src/main/content/jcr_root/content/campaigns/.content.xml
+
+Create content
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:rep="internal"
+     jcr:mixinTypes="[rep:AccessControllable]"
+     jcr:primaryType="sling:Folder"/>
+```
+
+### ui.content/src/main/content/jcr_root/content/campaigns/myemailsite/.content.xml
+
+More content
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+     jcr:primaryType="cq:Page">
+     <jcr:content
+         cq:allowedTemplates="[/libs/cq/personalization/templates/.*,/libs/mcm/templates/brand,/apps/.*/templates/newsletter.*,.*/designimporter/templates/.*,/libs/commerce/templates/promotion,/libs/commerce/templates/voucher,/apps/.*/templates/.*newsletter.*,/libs/mcm/campaign/templates/ac-email.*,/conf/core-email-components-examples/settings/wcm/templates/email-template]"
+         cq:lastModified="{Date}2022-03-09T08:32:21.308Z"
+         cq:lastModifiedBy="noor"
+         cq:template="/libs/mcm/templates/brand"
+         jcr:primaryType="cq:PageContent"
+         jcr:title="E-Mail enabled Site - Campaigns"
+         sling:resourceType="mcm/components/brandpage">
+         <par
+             jcr:primaryType="nt:unstructured"
+             sling:resourceType="foundation/components/parsys"/>
+     </jcr:content>
+     <master/>
+ </jcr:root>
+```
+
+### ui.content/src/main/content/jcr_root/content/campaigns/myemailsite/master/.content.xml
+
+Yet more content
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+     jcr:primaryType="cq:Page">
+     <jcr:content
+         cq:cloudserviceconfigs="[/etc/cloudservices/campaign/ac-dev]"
+         cq:lastModified="{Date}2022-03-07T14:00:00.308Z"
+         cq:lastModifiedBy="stein"
+         cq:template="/libs/cq/personalization/templates/ambit"
+         jcr:primaryType="cq:PageContent"
+         jcr:title="Master Area"
+         sling:resourceType="cq/personalization/components/ambitpage">
+         <par
+             jcr:primaryType="nt:unstructured"
+             sling:resourceType="foundation/components/parsys"/>
+     </jcr:content>
+     <core-email-spender/>
+ </jcr:root>
+```
+
+### ain/content/jcr_root/content/campaigns/myemailsite/master/core-email-spender/.content.xml
+
+Add content for the email spender.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+     jcr:primaryType="cq:Page">
+     <jcr:content
+         cq:lastModified="{Date}2016-05-16T19:18:14.325+02:00"
+         cq:lastModifiedBy="admin"
+         cq:targetEngine="cq_contexthub"
+         cq:template="/libs/cq/personalization/templates/campaign"
+         jcr:primaryType="cq:PageContent"
+         jcr:title="My E-Mail enabled Site - Campaign"
+         sling:resourceType="cq/personalization/components/campaignpage"
+         priority="1">
+         <par
+             jcr:primaryType="nt:unstructured"
+             sling:resourceType="foundation/components/parsys"/>
+         <cq:ActivitySettings jcr:primaryType="nt:unstructured"/>
+     </jcr:content>
+     <ordervalue75to100/>
+     <ordervalueover100/>
+     <e-mail-test-page/>
+ </jcr:root>
+```
+
+### ../jcr_root/content/campaigns/myemailsite/master/core-email-spender/email-page/.content.xml
+
+Add more content for the email spender.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+     jcr:primaryType="cq:Page">
+     <jcr:content
+         cq:lastModified="{Date}2022-03-10T21:07:32.411Z"
+         cq:lastModifiedBy="admin"
+         cq:template="/conf/myemailsite/settings/wcm/templates/email-content"
+         jcr:primaryType="cq:PageContent"
+         jcr:title="E-Mail Test Page"
+         sling:resourceType="myemailsite/components/email/page"
+         acMapping="mapRecipient"
+         acTemplateId="mailAEMContent"
+         acTemplateLabel="Email delivery with AEM content">
+         <root
+             jcr:primaryType="nt:unstructured"
+             sling:resourceType="wcm/foundation/components/responsivegrid">
+             <container
+                 jcr:primaryType="nt:unstructured"
+                 sling:resourceType="myemailsite/components/email/container"
+                 layout="3-3">
+                 <col-0
+                     jcr:primaryType="nt:unstructured"
+                     sling:resourceType="wcm/foundation/components/responsivegrid"/>
+                 <col-1
+                     jcr:primaryType="nt:unstructured"
+                     sling:resourceType="wcm/foundation/components/responsivegrid"/>
+                 <col-2
+                     jcr:primaryType="nt:unstructured"
+                     sling:resourceType="wcm/foundation/components/responsivegrid"/>
+             </container>
+         </root>
+     </jcr:content>
+ </jcr:root>
+```
