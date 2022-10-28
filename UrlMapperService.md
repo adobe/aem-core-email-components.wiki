@@ -1,7 +1,7 @@
 # UrlMapperService
 ## Overview
 
-This document is intended to provide information about the UrlMapperService. 
+This document provides information about the UrlMapperService. 
 
 ## Technical details
 
