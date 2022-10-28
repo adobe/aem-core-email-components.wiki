@@ -1,1 +1,0 @@
-Creates a set of parsys that get wrapped with a conditional code to render the content of each parsys only when the condition is true.
