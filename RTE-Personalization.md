@@ -1,3 +1,0 @@
-On most text input fields (e.g. in Text Component, Subject for Page Properties) as well as in the Content fragment editor (Multi line text field) we've added the RTE Personalization option. This allows you to easily add personalization fields to your text input, which will then be replaced by Adobe Campaign Classic with actual values when the email is send out.
-
-When clicking the Campaign Icon next to a textfield, a popup shows up from which you can select the personalization field. This list is synced with your Adobe Campaign Classic instance. The fields are managed in Adobe Campaign Classic in schema nms:seedMember. Please note: All fields in nms:seedMember must also be present in your recipient table.
