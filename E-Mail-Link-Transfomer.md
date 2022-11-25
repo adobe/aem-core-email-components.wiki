@@ -1,6 +1,6 @@
 # E-Mail Link Transformer
 
-When an e-mail is delivered to a recipient, externalisation of links and references to other assets is usually required. The Core E-Mail Components ship a [E-Mail Link Transformer implementation](https://github.com/adobe/aem-core-email-components/blob/development/bundles/core/src/main/java/com/adobe/cq/email/core/components/internal/services/EmailLinkTransformerFactory.java) to handles this in a common way.
+When an e-mail is delivered to a recipient, externalisation of links and references to other assets is usually required. The Core E-Mail Components ship a [E-Mail Link Transformer implementation](https://github.com/adobe/aem-core-email-components/blob/development/bundles/core/src/main/java/com/adobe/cq/email/core/components/internal/services/EmailLinkTransformerFactory.java) to handle this in a common way.
 
 The transformer implementation needs to be enabled in the [Apache Sling rewriter pipeline](https://sling.apache.org/documentation/bundles/output-rewriting-pipelines-org-apache-sling-rewriter.html) that handles e-mail pages in the page editor and when the e-mail is exported. 
 
