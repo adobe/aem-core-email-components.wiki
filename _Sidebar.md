@@ -4,5 +4,5 @@
 * [CSS Styles Inliner: Technical documentation](https://github.com/adobe/aem-core-email-components/wiki/CSS-Styles-Inliner:-Technical-documentation)
 * [HTML Inliner](https://github.com/adobe/aem-core-email-components/wiki/HTML-Inliner)
 * [HTML Sanitizing](https://github.com/adobe/aem-core-email-components/wiki/HTML-Sanitizing)
-* [UrlMapperService](https://github.com/adobe/aem-core-email-components/wiki/UrlMapperService)
+* [E-Mail Link Transformer](https://github.com/adobe/aem-core-email-components/wiki/E-Mail-Link-Transfomer)
 * [Wrapper DIV Remover](https://github.com/adobe/aem-core-email-components/wiki/Wrapper-DIV-Remover)
